@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Animal Info Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      body {
+        background: linear-gradient(135deg, #e0f7fa, #fff);
+        font-family: "Poppins", sans-serif;
+      }
+      .animal-img {
+        cursor: pointer;
+      }
+      .animal-img:hover {
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+      }
+      .card {
+        border-radius: 15px;
+      }
+      .card:hover {
+        background-color: #f0f8ff;
+      }
+      h5 {
+        font-weight: 600;
+      }
+    </style>
+  </head>
+ 
+  <body>
+    <div class="container my-4">
+      <h2 class="text-center text-primary mb-4">Animal Information Gallery</h2>
+      <!-- Elephant -->
+      <div class="row my-3 align-items-center">
+        <div class="col-5 col-md-3 col-lg-2 text-center">
+          <img src="Images/Elephant.jpg" class="rounded-circle img-fluid animal-img" data-bs-toggle="collapse" data-bs-target="#collapse_elephant" alt="Elephant">
+        </div>
+        <div class="col-7 col-md-9 col-lg-10 collapse" id="collapse_elephant">
+          <div class="card p-3 shadow-sm border-0 bg-light w-100">
+            <h5 class="text-primary mb-2">Elephant</h5>
+            <p>The elephant is the largest land animal on Earth. Known for its intelligence and memory, elephants live in herds and communicate through low-frequency sounds called infrasound.</p>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Lion -->
+      <div class="row my-3 align-items-center">
+        <div class="col-5 col-md-3 col-lg-2 text-center">
+          <img src="Images/Lion.webp" class="rounded-circle img-fluid animal-img" data-bs-toggle="collapse" data-bs-target="#collapse_lion" alt="Lion">
+        </div>
+        <div class="col-7 col-md-9 col-lg-10 collapse" id="collapse_lion">
+          <div class="card p-3 shadow-sm border-0 bg-light w-100">
+            <h5 class="text-primary mb-2">Lion</h5>
+            <p>Lions are known as the “king of the jungle.” They live in groups called prides and are powerful predators, relying on teamwork during hunts.</p>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Panda -->
+      <div class="row my-3 align-items-center">
+        <div class="col-5 col-md-3 col-lg-2 text-center">
+          <img src="Images/panda.webp" class="rounded-circle img-fluid animal-img" data-bs-toggle="collapse" data-bs-target="#collapse_panda" alt="Panda">
+        </div>
+        <div class="col-7 col-md-9 col-lg-10 collapse" id="collapse_panda">
+          <div class="card p-3 shadow-sm border-0 bg-light w-100">
+            <h5 class="text-primary mb-2">Panda</h5>
+            <p>Pandas are gentle giants native to China. They primarily eat bamboo and are symbols of peace and conservation efforts worldwide.</p>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Dolphin -->
+      <div class="row my-3 align-items-center">
+        <div class="col-5 col-md-3 col-lg-2 text-center">
+          <img src="Images/Dolphin.jpg" class="rounded-circle img-fluid animal-img" data-bs-toggle="collapse" data-bs-target="#collapse_dolphin" alt="Dolphin">
+        </div>
+        <div class="col-7 col-md-9 col-lg-10 collapse" id="collapse_dolphin">
+          <div class="card p-3 shadow-sm border-0 bg-light w-100">
+            <h5 class="text-primary mb-2">Dolphin</h5>
+            <p>Dolphins are intelligent marine mammals known for their playful behavior and communication skills. They use echolocation to navigate and find food.</p>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Tiger -->
+      <div class="row my-3 align-items-center">
+        <div class="col-5 col-md-3 col-lg-2 text-center">
+          <img src="Images/Tiger1.jpg" class="rounded-circle img-fluid animal-img" data-bs-toggle="collapse" data-bs-target="#collapse_tiger" alt="Tiger">
+        </div>
+        <div class="col-7 col-md-9 col-lg-10 collapse" id="collapse_tiger">
+          <div class="card p-3 shadow-sm border-0 bg-light w-100">
+            <h5 class="text-primary mb-2">Tiger</h5>
+            <p>The tiger is the largest cat species in the world. With its distinctive orange coat and black stripes, it is both beautiful and powerful, symbolizing strength and courage.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
